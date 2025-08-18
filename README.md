@@ -1,5 +1,6 @@
 ## Hi  👋
-<script src="https://opencollective.com/mohammadreza-samani/donate/button.js"></script>
+[![Open Collective](https://opencollective.com/mohammadreza-samani/tiers/badge.svg)](https://opencollective.com/mohammadreza-samani)
+
 - 🔭 I’m currently working on KAMRAD
 <div>
   <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mr-samani&layout=compact&theme=dark&new=1" alt="mr-samani" />
